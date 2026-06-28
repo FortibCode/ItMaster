@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>IT MASTER A PROPOS DE  NOUS</title>
+
+
+<!-- DEPENDANCES -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    .banner {
+        position: relative;
+        overflow: hidden;
+    }
+    .banner-slider .item {
+        position: relative;
+        height: 80vh;
+        min-height: 500px;
+    }
+    .banner-slider img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .banner-caption {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        color: white;
+        max-width: 600px;
+    }
+    .banner-caption h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+    .button-wrap {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+    }
+    .site-btn-blue, .site-btn-white {
+        padding: 12px 25px;
+        border-radius: 5px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    .site-btn-blue {
+        background: #0066cc;
+        color: white;
+    }
+    .site-btn-blue:hover {
+        background: #0055aa;
+    }
+    .site-btn-white {
+        background: rgba(255,255,255,0.2);
+        color: white;
+        border: 2px solid white;
+    }
+    .site-btn-white:hover {
+        background: white;
+        color: #0066cc;
+    }
+    .owl-nav button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(0,0,0,0.5) !important;
+        color: white !important;
+        width: 50px;
+        height: 50px;
+        border-radius: 50% !important;
+        font-size: 2rem !important;
+    }
+    .owl-nav button.owl-prev {
+        left: 20px;
+    }
+    .owl-nav button.owl-next {
+        right: 20px;
+    }
+    .owl-dots {
+        position: absolute;
+        bottom: 20px;
+        width: 100%;
+        text-align: center;
+    }
+    .owl-dots button.owl-dot {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.5) !important;
+        margin: 0 5px;
+    }
+    .owl-dots button.owl-dot.active {
+        background: white !important;
+    }
+    @media (max-width: 768px) {
+        .banner-slider .item {
+            height: 60vh;
+            min-height: 400px;
+        }
+        .banner-caption h1 {
+            font-size: 2rem;
+        }
+        .button-wrap {
+            flex-direction: column;
+            gap: 10px;
+        }
+    }
+</style>
+
+<script>
+	function enableSubmitBtn(){
+		document.getElementById("mySubmitbtn").disabled=false;
+	}
+</script>
+
+<!-- image -->
+ <style>
+        /* Style de base pour l'image responsive */
+        .img-fluid {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Conteneur optionnel pour mieux contrôler la taille */
+        .logo-container {
+            width: 100%;
+            max-width: 168px; /* Largeur maximale = taille originale */
+            margin: 0 auto;
+        }
+        
+        /* Version mobile */
+        @media (max-width: 768px) {
+            .logo-container {
+                max-width: 120px;
+            }
+        }
+        
+        /* Version très petits écrans */
+        @media (max-width: 480px) {
+            .logo-container {
+                max-width: 100px;
+            }
+        }
+    </style>
+
+
+<!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <style>
+        /* Footer Styles */
+        .site-footer {
+            background-color: #2c3e50;
+            color: white;
+            padding-top: 60px;
+        }
+        
+        .footer-col {
+            margin-bottom: 30px;
+        }
+        
+        .footer-col h4 {
+            color: #fff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: #FFA500;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-col ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-col ul li a:hover {
+            color: #FFA500;
+        }
+        
+        .footer-logo img {
+            max-width: 150px;
+            height: auto;
+        }
+        
+        .footer-newsletter input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+        
+        .footer-newsletter button {
+            background-color: #FFA500;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+        
+        .footer-newsletter button:hover {
+            background-color: #e69500;
+        }
+        
+        .footer-bottom {
+            background-color: #1a252f;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .ftr-content p, .ftr-content a {
+            color: #bdc3c7;
+            margin: 0 10px;
+        }
+        
+        .ftr-content a:hover {
+            color: #FFA500;
+            text-decoration: none;
+        }
+        /* Styles pour le conteneur principal */
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+/* Styles pour la liste des médias sociaux */
+.s-media_1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem; /* Espacement entre les icônes */
+}
+
+.s-media_1 li {
+    display: inline-block;
+}
+
+/* Styles généraux des liens */
+.s-media_1 a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: opacity 0.3s ease;
+}
+
+.s-media_1 a:hover {
+    opacity: 0.8;
+}
+
+/* Couleurs spécifiques pour chaque réseau social */
+.s-media_1 a[href*="facebook.com"] {
+    color: #3b5998;
+}
+
+.s-media_1 a[href*="linkedin.com"] {
+    color: #0077b5;
+}
+
+.s-media_1 a[href*="twitter.com"] {
+    color: #1da1f2;
+}
+
+.s-media_1 a[href*="instagram.com"] {
+    color: #e1306c;
+}
+
+.s-media_1 a[href*="youtube.com"] {
+    color: #ff0000;
+}
+
+/* Style pour le texte à côté des icônes */
+.s-media_1 a .d-none.d-sm-inline {
+    display: none;
+}
+
+@media (min-width: 576px) {
+    .s-media .d-none.d-sm-inline {
+        display: inline;
+    }
+}
+
+/* Ajoutez ces classes à vos balises <a> */
+.social-facebook { color: #3b5998; }
+.social-linkedin { color: #0077b5; }
+.social-twitter { color: #1da1f2; }
+.social-instagram { color: #e1306c; }
+.social-youtube { color: #ff0000; }
+
+/* Exemple d'utilisation dans le HTML :
+<a href="..." class="social-facebook">...</a>
+*/
+        .ScrollTop {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #FFA500;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .ScrollTop.visible {
+            opacity: 1;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 991.98px) {
+            .footer-col {
+                text-align: center;
+            }
+            
+            .footer-col h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link href="css/responsive.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Nunito+Sans:wght@300;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Color Switcher Mockup -->
+<link href="css/color-switcher-design.css" rel="stylesheet">
+
+<!-- Color Themes -->
+<link id="theme-color-file" href="css/color-themes/default-theme.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="images/icone.png" type="image/x-icon">
+<link rel="icon" href="images/icone.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body class="hidden-bar-wrapper">
+
+<div class="page-wrapper">
+ 	
+    <!-- Preloader -->
+    <div class="preloader"></div>
+ 	
+ 	<!-- Main Header -->
+    <header class="main-header header-style-one">
+    <!-- Header Top -->
+    <div class="header-top">
+        <div class="auto-container">
+            <div class="clearfix">
+                <!-- Top Left -->
+                
+                <!-- Top Right -->
+                <div class="top-right pull-right">
+                    <!-- Social Box -->
+                    <ul class="social-box">
+                        <li>
+                                <a href="contacte.html">
+                                    <img src="./images/backup.png" alt="Espace client">
+                                    <span>Espace client</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="rejoindre.html">
+                                    <img src="./images/telephone.png" alt="Nous rejoindre">
+                                    <span>Nous rejoindre</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="account.html">
+                                    <img src="./images/hotline.png" alt="Nous contacter">
+                                    <span>Nous Contacter</span>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!--Header-Upper-->
+    <div class="header-upper">
+        <div class="auto-container clearfix">
+            <div class="pull-left logo-box">
+                <div class="logo"><a href="index.html"><img src="./images/Logo-It-Master-Africa-petit-blanc.png" alt="" title="" width="180"></a></div>
+            </div>
+            
+            <div class="nav-outer clearfix">
+                <!-- Mobile Navigation Toggler -->
+                <div class="mobile-nav-toggler"><span class="icon flaticon-menu"></span></div>
+                
+                <!-- Main Menu -->
+                <nav class="main-menu navbar-expand-md">
+                    <div class="navbar-header">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
+                    
+                    <div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+                        <ul class="navigation clearfix">
+                            <li ><a href="index.html" >Acceuil</a>
+                            </li>
+    
+                                
+                            </li>
+                            <li class="dropdown"><a href="#">Nos services</a>
+                                <ul>
+                                    <li><a href="development.html">Développement</a></li>
+                                    <li><a href="intégration.html">Formation</a></li>
+                                    <li><a href="creation_graphique.html">Conseil</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="realisation.html">Nos réalisations</a></li>
+							<li><a href="about.html">A propos</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                
+                <!-- Right Side Container -->
+                <div class="outer-box clearfix">
+                   
+                    
+                    <!-- Quote Button -->
+                    <div class="btn-box">
+                        <a href="contact.html" class="theme-btn btn-style-one"><span class="txt">Free Consulting</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Header Upper-->
+    
+    <!-- Sticky Header -->
+    <div class="sticky-header">
+        <div class="auto-container clearfix">
+            <div class="logo pull-left">
+                <a href="index.html" title=""><img src="images/Logo-It-Master-Africa.png"  width="180" title=""></a>
+            </div>
+            
+            <div class="pull-right">
+                <nav class="main-menu">
+                  
+                </nav>
+                
+                 
+            </div>
+        </div>
+    </div>
+    <!-- End Sticky Menu -->
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon flaticon-multiply"></span></div>
+        
+        <nav class="menu-box">
+            <div class="nav-logo"><a href="index.html"><img src="images/Logo-It-Master-Africa.png" width="180" alt="" title=""></a></div>
+            <div class="menu-outer"></div>
+        </nav>
+    </div>
+    <!-- End Mobile Menu -->
+</header>
+
+     
+    <style>
+        .banner {
+            position: relative;
+            overflow: hidden;
+        }
+        .banner-slider .item {
+            position: relative;
+            height: 80vh;
+            min-height: 500px;
+        }
+        .banner-slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .banner-caption {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            max-width: 600px;
+        }
+        .banner-caption h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .button-wrap {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .site-btn-blue, .site-btn-white {
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .site-btn-blue {
+            background: #0066cc;
+            color: white;
+        }
+        .site-btn-blue:hover {
+            background: #0055aa;
+        }
+        .site-btn-white {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 2px solid white;
+        }
+        .site-btn-white:hover {
+            background: white;
+            color: #0066cc;
+        }
+        .owl-nav button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5) !important;
+            color: white !important;
+            width: 50px;
+            height: 50px;
+            border-radius: 50% !important;
+            font-size: 2rem !important;
+        }
+        .owl-nav button.owl-prev {
+            left: 20px;
+        }
+        .owl-nav button.owl-next {
+            right: 20px;
+        }
+        .owl-dots {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+        }
+        .owl-dots button.owl-dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.5) !important;
+            margin: 0 5px;
+        }
+        .owl-dots button.owl-dot.active {
+            background: white !important;
+        }
+        @media (max-width: 768px) {
+            .banner-slider .item {
+                height: 60vh;
+                min-height: 400px;
+            }
+            .banner-caption h1 {
+                font-size: 2rem;
+            }
+            .button-wrap {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+	
+	<!-- END sidebar widget item -->
+	
+	
+    <!--End Page Title-->
+	<section class="about-section" style="padding: 100px 0; background: linear-gradient(135deg, #f8fafc 0%, #f0fff4 100%);">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+    <div class="row" style="display: flex; flex-wrap: wrap; margin: 0 -15px; align-items: center;">
+      
+      <!-- Colonne Image (ordre modifié pour mobile) -->
+      <div class="col-lg-7 order-lg-1 order-2" style="padding: 0 15px; margin-bottom: 30px;">
+        <div class="image-wrapper" style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(16, 185, 129, 0.15); border: 8px solid white;">
+          <img src="./images/itmaster.png" 
+               alt="Équipe de professionnels IT collaborant" 
+               style="width: 100%; height: auto; display: block; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);"
+               onmouseover="this.style.transform='scale(1.03)'; this.style.boxShadow='0 15px 30px rgba(16, 185, 129, 0.2)'" 
+               onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none'">
+        </div>
+      </div>
+      
+      <!-- Colonne Texte -->
+      <div class="col-lg-5 order-lg-2 order-1" style="padding: 0 15px; margin-bottom: 40px;">
+        <div class="text-content" style="padding: 0 20px;">
+          <span style="display: inline-block; color: #10b981; font-weight: 600; letter-spacing: 1px; margin-bottom: 15px; text-transform: uppercase;">À propos de nous</span>
+          <h2 style="color: #1f2937; font-size: 36px; font-weight: 700; margin-bottom: 25px; line-height: 1.3; position: relative;">
+            Votre partenaire technologique
+            <span style="position: absolute; bottom: -10px; left: 0; width: 60px; height: 4px; background: #10b981; border-radius: 2px;"></span>
+          </h2>
+          
+          <div style="color: #4b5563; font-size: 17px; line-height: 1.8; margin-bottom: 30px;">
+            <p style="margin-bottom: 20px;">
+              <span style="color: #10b981; font-weight: 600;">Créer en Août 2012 à Libreville (Gabon)</span> par un groupe d'étudiant,<br> <span style="color: #10b981; font-weight: 600;">IT MASTER-AFRICA</span> est une entreprise spécialisée dans les nouvelles technologies de l'information en Afrique. Elle propose des solutions <br>informatiques pour répondre aux différentes problématiques rencontrées dans différents pays à travers le continent Africain.
+            </p>
+            <p>
+              Soliciter les services de ITMaster-Africa Construire un choix judicieu  pour une information optimale de votre structure.
+            </p>
+          </div>
+          
+          <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+            <a href="account.html" style="display: inline-block; padding: 12px 30px; background-color: #10b981; color: white; text-decoration: none; border-radius: 6px; font-weight: 600; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);"
+               onmouseover="this.style.backgroundColor='#0e9f76'; this.style.transform='translateY(-2px)'"
+               onmouseout="this.style.backgroundColor='#10b981'; this.style.transform='translateY(0)'">
+              Nous contacter
+            </a>
+            <a href="service_cloud.html" style="display: inline-block; padding: 12px 30px; background-color: white; color: #10b981; text-decoration: none; border-radius: 6px; font-weight: 600; transition: all 0.3s ease; border: 2px solid #10b981;"
+               onmouseover="this.style.backgroundColor='#f0fdf4'; this.style.transform='translateY(-2px)'"
+               onmouseout="this.style.backgroundColor='white'; this.style.transform='translateY(0)'">
+              Nos services
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="services-section" style="padding: 60px 0; position: relative; background-color: #f8fafc;">
+    <!-- Fond avec motif -->
+    <div class="pattern-layer" style="background-image: url(images/background/pattern-2.png); opacity: 0.1;"></div>
+    
+    <div class="auto-container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <!-- Titre section -->
+        <div class="section-title text-left with-arrow wow animate__fadeInUp" 
+             data-wow-duration="2s" data-wow-delay="0.3s" data-aos="fade-up"
+             style="margin-bottom: 40px;">
+            <h2 style="color: #2b6cb0; font-size: clamp(28px, 3vw, 36px); font-weight: 700; margin-bottom: 15px;">
+                Nos valeurs
+            </h2>
+            <p class="our-value-p" style="color: #38a169; font-size: clamp(14px, 1.8vw, 16px); line-height: 1.6; max-width: 800px;">
+                Notre entreprise est ancrée dans un ensemble de valeurs fondamentales qui nous guident au quotidien. 
+                Ces valeurs essentielles ne sont pas simplement des mots, mais des piliers qui soutiennent notre vision. 
+                Elles constituent notre boussole, nous guidant sur le chemin de la réussite et d'un impact durable.
+            </p>
+        </div>
+        
+        <!-- Grille de valeurs -->
+        <div class="valerus_outr">
+            <div class="row" style="display: flex; flex-wrap: wrap; margin: 0 -15px;">
+                <!-- Bloc Innovation -->
+                <div class="service-block col-lg-3 col-md-6 col-sm-12" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="inner-box" style="background: #ffffff; border-radius: 10px; padding: 25px; height: 100%; 
+                         box-shadow: 0 5px 15px rgba(43, 108, 176, 0.1); transition: all 0.3s ease; border-top: 4px solid #2b6cb0;">
+                        <div class="icon-box" style="margin-bottom: 20px; text-align: center;">
+                            <img width="70" height="70" src="./images/icon_1.png" alt="Innovation" 
+                                 style="filter: hue-rotate(180deg); object-fit: contain;"/>
+                        </div>
+                        <h5 style="font-size: clamp(18px, 2vw, 20px); font-weight: 600; margin-bottom: 12px; text-align: center; color: #2b6cb0;">
+                            <a href="#" style="color: #2b6cb0; text-decoration: none;">Innovation</a>
+                        </h5>             
+                        <div class="text" style="color: #4a5568; font-size: clamp(13px, 1.6vw, 14px); line-height: 1.6; text-align: center;">
+                            <p>L'innovation est notre moteur principal, une force puissante qui nous pousse à dépasser les limites et à créer des solutions novatrices au quotidien.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bloc Satisfaction -->
+                <div class="service-block col-lg-3 col-md-6 col-sm-12" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="inner-box" style="background: #ffffff; border-radius: 10px; padding: 25px; height: 100%; 
+                         box-shadow: 0 5px 15px rgba(43, 108, 176, 0.1); transition: all 0.3s ease; border-top: 4px solid #38a169;">
+                        <div class="icon-box" style="margin-bottom: 20px; text-align: center;">
+                            <img width="70" height="70" src="./images/icon_2.png" alt="Satisfaction client" 
+                                 style="filter: hue-rotate(90deg); object-fit: contain;"/>
+                        </div>
+                        <h5 style="font-size: clamp(18px, 2vw, 20px); font-weight: 600; margin-bottom: 12px; text-align: center; color: #38a169;">
+                            <a href="#" style="color: #38a169; text-decoration: none;">Satisfaction</a>
+                        </h5>
+                        <div class="text" style="color: #4a5568; font-size: clamp(13px, 1.6vw, 14px); line-height: 1.6; text-align: center;">
+                            <p>Nous nous évertuons sans relâche, et avec détermination à surpasser les attentes de nos clients, car leur satisfaction est notre plus grande récompense.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bloc Responsabilité -->
+                <div class="service-block col-lg-3 col-md-6 col-sm-12" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="inner-box" style="background: #ffffff; border-radius: 10px; padding: 25px; height: 100%; 
+                         box-shadow: 0 5px 15px rgba(43, 108, 176, 0.1); transition: all 0.3s ease; border-top: 4px solid #2b6cb0;">
+                        <div class="icon-box" style="margin-bottom: 20px; text-align: center;">
+                            <img width="70" height="70" src="./images/icon_3.png" alt="Responsabilité" 
+                                 style="filter: hue-rotate(180deg); object-fit: contain;"/>
+                        </div>
+                        <h5 style="font-size: clamp(18px, 2vw, 20px); font-weight: 600; margin-bottom: 12px; text-align: center; color: #2b6cb0;">
+                            <a href="#" style="color: #2b6cb0; text-decoration: none;">Responsabilité</a>
+                        </h5>             
+                        <div class="text" style="color: #4a5568; font-size: clamp(13px, 1.6vw, 14px); line-height: 1.6; text-align: center;">
+                            <p>La responsabilité est profondément enracinée dans notre identité. Nous assumons pleinement notre devoir en adoptant des pratiques éthiques.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bloc Excellence -->
+                <div class="service-block col-lg-3 col-md-6 col-sm-12" style="padding: 0 15px; margin-bottom: 30px;">
+                    <div class="inner-box" style="background: #ffffff; border-radius: 10px; padding: 25px; height: 100%; 
+                         box-shadow: 0 5px 15px rgba(43, 108, 176, 0.1); transition: all 0.3s ease; border-top: 4px solid #38a169;">
+                        <div class="icon-box" style="margin-bottom: 20px; text-align: center;">
+                            <img width="70" height="70" src="./images/icon_4.png" alt="Excellence" 
+                                 style="filter: hue-rotate(90deg); object-fit: contain;"/>
+                        </div>
+                        <h5 style="font-size: clamp(18px, 2vw, 20px); font-weight: 600; margin-bottom: 12px; text-align: center; color: #38a169;">
+                            <a href="#" style="color: #38a169; text-decoration: none;">Excellence</a>
+                        </h5>
+                        <div class="text" style="color: #4a5568; font-size: clamp(13px, 1.6vw, 14px); line-height: 1.6; text-align: center;">
+                            <p>L'excellence est notre quête incessante, une ambition constante. Nous aspirons à la perfection dans chaque aspect de notre travail.</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+	
+
+	<section class="sponsors-section style-two" style="padding: 80px 0; background-color: #f6fff6; overflow: hidden;">
+    <div class="auto-container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+        <div class="section-title text-center with-arrow wow animate__fadeInUp" data-wow-duration="2s" data-wow-delay="0.3s">
+            <h2 style="color: #2e7d32; font-weight: 700; margin-bottom: 20px;">Une équipe passionnée et dynamique</h2>
+            <p style="color: #4e944f; font-size: 16px; line-height: 1.6; max-width: 800px; margin: 0 auto 40px;">
+                Nous travaillons à continuellement repousser les limites de l'innovation avec créativité et détermination grâce à notre équipe dynamique et inébranlablement passionnée de la technologie. Ensemble, nous rêvons d'un avenir où les possibilités de nos solutions seront infinies.
+            </p>
+        </div>
+
+        <div class="carousel-outer" style="overflow: hidden;">
+            <ul class="sponsors-carousel owl-carousel owl-theme" style="margin: 0 -15px;">
+                <!-- Répétez ce bloc pour chaque membre -->
+                <!-- Membre -->
+                <li style="padding: 0 15px;">
+                    <div class="item" style="background: #ffffff; border-radius: 10px; padding: 20px; box-shadow: 0 8px 20px rgba(0,128,0,0.1);">
+                        <div class="staff-pic" style="margin-bottom: 20px; text-align: center;">
+                            <img src="./images/photo_1.jpg" alt="Patient ROMJEBBEU" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #c8e6c9;">
+                        </div>
+                        <div class="staff_desc text-center">
+                            <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 5px;">Patient ROMJEBBEU</h4>
+                            <h5 style="color: #66bb6a; font-size: 14px; margin-bottom: 15px;">Chief Executive Officer</h5>
+                            <ul style="display: flex; justify-content: center; gap: 15px; list-style: none; padding: 0; margin: 0;">
+                                <li><a href="https://www.linkedin.com/in/patient-romjebbeu/" target="_blank" style="color: #0077b5;"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="https://twitter.com/romjebbeu" target="_blank" style="color: #1da1f2;"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://www.facebook.com/patient.romjebbeu/" target="_blank" style="color: #4267b2;"><i class="fa fa-facebook"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li style="padding: 0 15px;">
+                    <div class="item" style="background: #ffffff; border-radius: 10px; padding: 20px; box-shadow: 0 8px 20px rgba(0,128,0,0.1);">
+                        <div class="staff-pic" style="margin-bottom: 20px; text-align: center;">
+                            <img src="./images/photo_2.png" alt="Ménès NEDOUMBAYEL" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #c8e6c9;">
+                        </div>
+                        <div class="staff_desc text-center">
+                            <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 5px;">Ménès NEDOUMBAYEL</h4>
+                            <h5 style="color: #66bb6a; font-size: 14px; margin-bottom: 15px;">Chief Technology Officer</h5>
+                            <ul style="display: flex; justify-content: center; gap: 15px; list-style: none; padding: 0; margin: 0;">
+                                <li><a href="https://www.linkedin.com/in/menesco/" target="_blank" style="color: #0077b5;"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="#" target="_blank" style="color: #1da1f2;"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://facebook.com/nedmenes" target="_blank" style="color: #4267b2;"><i class="fa fa-facebook"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+
+                <li style="padding: 0 15px;">
+                    <div class="item" style="background: #ffffff; border-radius: 10px; padding: 20px; box-shadow: 0 8px 20px rgba(0,128,0,0.1);">
+                        <div class="staff-pic" style="margin-bottom: 20px; text-align: center;">
+                            <img src="./images/photo_3.jpg" alt="Abderl-Jaward BOKOUM" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #c8e6c9;">
+                        </div>
+                        <div class="staff_desc text-center">
+                            <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 5px;">Abderl-Jaward BOKOUM	</h4>
+                            <h5 style="color: #66bb6a; font-size: 14px; margin-bottom: 15px;">Chief Marketing Officer</h5>
+                            <ul style="display: flex; justify-content: center; gap: 15px; list-style: none; padding: 0; margin: 0;">
+                                <li><a href="https://www.linkedin.com/in/abderl-jaward-bokoum-2706a3184/" target="_blank" style="color: #0077b5;"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="#" target="_blank" style="color: #1da1f2;"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://facebook.com/abderl-jaward-bokoum-2706a3184" target="_blank" style="color: #4267b2;"><i class="fa fa-facebook"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+
+                <li style="padding: 0 15px;">
+                    <div class="item" style="background: #ffffff; border-radius: 10px; padding: 20px; box-shadow: 0 8px 20px rgba(0,128,0,0.1);">
+                        <div class="staff-pic" style="margin-bottom: 20px; text-align: center;">
+                            <img src="./images/photo_6.png" alt="Karelle BISSO" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #c8e6c9;">
+                        </div>
+                        <div class="staff_desc text-center">
+                            <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 5px;">Karelle BISSO GOOD</h4>
+                            <h5 style="color: #66bb6a; font-size: 14px; margin-bottom: 15px;">Accountant Assistant	</h5>
+                            <ul style="display: flex; justify-content: center; gap: 15px; list-style: none; padding: 0; margin: 0;">
+                                <li><a href="https://www.linkedin.com/in/karelle-bissso-63913419a/" target="_blank" style="color: #0077b5;"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="#" target="_blank" style="color: #1da1f2;"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://karelle-bissso-63913419a" target="_blank" style="color: #4267b2;"><i class="fa fa-facebook"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+                <li style="padding: 0 15px;">
+                    <div class="item" style="background: #ffffff; border-radius: 10px; padding: 20px; box-shadow: 0 8px 20px rgba(0,128,0,0.1);">
+                        <div class="staff-pic" style="margin-bottom: 20px; text-align: center;">
+                            <img src="./images/photo_4.jpg" alt="	Bendy Elnathan GAOUGUE	" style="width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 3px solid #c8e6c9;">
+                        </div>
+                        <div class="staff_desc text-center">
+                            <h4 style="color: #2e7d32; font-weight: 600; margin-bottom: 5px;">	Bendy Elnathan GAOUGUE	</h4>
+                            <h5 style="color: #66bb6a; font-size: 14px; margin-bottom: 15px;">Software Developer</h5>
+                            <ul style="display: flex; justify-content: center; gap: 15px; list-style: none; padding: 0; margin: 0;">
+                                <li><a href="http://www.linkedin.com/in/elnathan-bendy-gaougu%C3%A9" target="_blank" style="color: #0077b5;"><i class="fa fa-linkedin"></i></a></li>
+                                <li><a href="#" target="_blank" style="color: #1da1f2;"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://elnathan-bendy-gaougu%C3%A9" target="_blank" style="color: #4267b2;"><i class="fa fa-facebook"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+
+               
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<!-- Section Prix -->
+ <!-- SECTION PRIX ET RÉCOMPENSES -->
+<section class="soutenu_sec" style="padding: 80px 0; background-color: #f4fbf6;">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+    <div class="section-title text-center" style="margin-bottom: 50px;">
+      <h2 style="color: #2e7d32; font-size: 36px; font-weight: 700; margin-bottom: 20px;">Prix et récompenses</h2>
+      <p style="color: #4a4a4a; font-size: 16px; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+        Grâce aux prix remportés lors de différentes compétitions, nous avons pu bénéficier d'un accompagnement précieux de la part des organisations nationales et internationales qui ont pleinement compris notre potentiel.
+      </p>
+    </div>
+
+    <div class="soutenu-outr" style="margin-top: 40px;">
+      <div class="owl-carousel soutenu-slider">
+        <!-- Prix 1 -->
+        <div class="item award-card">
+          <div class="award-logo">
+            <img src="./images/logo_1.png" alt="Fondation Tony Elumelu">
+          </div>
+          <div class="award-text">
+            <p>
+              Lauréats du programme de la <strong>Fondation Tony Elumelu</strong> en 2018 parmi cinq (5) Gabonais. Un accompagnement entrepreneurial panafricain remarquable.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prix 2 -->
+        <div class="item award-card">
+          <div class="award-logo">
+            <img src="./images/logo_2.png" alt="Coop'Innov 2017">
+          </div>
+          <div class="award-text">
+            <p>
+              Gagnants du concours <strong>Coop'Innov 2017</strong>, organisé par l'Ambassade de France avec JA Gabon : innovation et coopération au cœur de notre vision.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prix 3 -->
+        <div class="item award-card">
+          <div class="award-logo">
+            <img src="./images/logo_3.png" alt="JA Gabon Incubation">
+          </div>
+          <div class="award-text">
+            <p>
+              Incubés pendant deux (2) ans au sein de <strong>JA Gabon</strong>, où nous avons développé nos compétences en entrepreneuriat et gestion de projet.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prix 4 -->
+        <div class="item award-card">
+          <div class="award-logo">
+            <img src="./images/logo_4.png" alt="55H de l’Innovathon - Francophonie">
+          </div>
+          <div class="award-text">
+            <p>
+              Finalistes parmi les trois (3) lauréats gabonais du concours <strong>"55H de l'Innovathon"</strong>, organisé par l’<strong>OIF</strong> : un honneur francophone.
+            </p>
+          </div>
+        </div>
+
+        <!-- Prix 5 -->
+        <div class="item award-card">
+          <div class="award-logo">
+            <img src="./images/prix.png" alt="Prix Jeunesse et Innovation Gabon">
+          </div>
+          <div class="award-text">
+            <p>
+              Récompensés par le <strong>Prix Jeunesse & Innovation Gabon</strong> 2020, pour notre impact social positif et nos solutions créatives face aux enjeux locaux.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STYLES -->
+<style>
+.award-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  margin: 15px;
+  height: 100%;
+  box-shadow: 0 6px 20px rgba(33, 150, 243, 0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #e0f2f1;
+}
+
+.award-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(33, 150, 243, 0.15);
+  border-color: #81d4fa;
+}
+
+.award-logo {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.award-logo img {
+  max-height: 100%;
+  max-width: 80%;
+  object-fit: contain;
+}
+
+.award-text p {
+  color: #2e7d32;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .award-card {
+    padding: 20px;
+  }
+
+  .award-logo img {
+    max-width: 60%;
+  }
+
+  .award-text p {
+    font-size: 14px;
+  }
+}
+</style>
+
+
+<!-- JS POUR LE CAROUSEL -->
+<script>
+$(document).ready(function(){
+  $('.soutenu-slider').owlCarousel({
+    loop: true,
+    margin: 30,
+    nav: true,
+    navText: ['<i class="fas fa-chevron-left"></i>', '<i class="fas fa-chevron-right"></i>'],
+    dots: true,
+    autoplay: true,
+    autoplayTimeout: 5000,
+    responsive: {
+      0: { items: 1 },
+      600: { items: 2 },
+      1000: { items: 3 }
+    }
+  });
+});
+</script>
+	<section class="life-in-coutries-sec realisation-sec" style="background: linear-gradient(135deg, #1e4620, #68d391); padding: 80px 0; color: white;">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+    <div class="section-title wht text-center with-arrow wow animate__fadeInUp" 
+         data-wow-duration="2s" data-wow-delay="0.3s" data-aos="fade-up"
+         style="margin-bottom: 50px;">
+      <h2 style="font-size: 36px; margin-bottom: 20px; font-weight: 700;">
+        Quelques chiffres clés
+      </h2>
+      <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+        Au fil des années, notre parcours s'est enrichi de réalisations remarquables dans divers domaines, tout en fournissant un accompagnement sur mesure à nos clients en fonction de leurs besoins spécifiques.
+      </p>
+    </div>
+
+    <div class="life-in-outr">
+      <div class="row" style="display: flex; flex-wrap: wrap; margin: 0 -15px;">
+        <!-- Collaborateurs -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="15">0</span><span>+</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Collaborateurs
+            </p>
+          </div>
+        </div>
+
+        <!-- Clients satisfaits -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="95">0</span><span>%</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Clients satisfaits
+            </p>
+          </div>
+        </div>
+
+        <!-- Années d'expérience -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="7">0</span><span>+</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Années d'expérience
+            </p>
+          </div>
+        </div>
+
+        <!-- Projets aboutis -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="97">0</span><span>%</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Projets aboutis
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Script compteur (inchangé) -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const counters = document.querySelectorAll('.counter');
+  const speed = 200;
+  
+  const animateCounters = () => {
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      const increment = target / speed;
+      
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(animateCounters, 1);
+      } else {
+        counter.innerText = target;
+      }
+    });
+  };
+  
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounters();
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  
+  observer.observe(document.querySelector('.life-in-coutries-sec'));
+});
+</script>
+
+<!-- Styles CSS supplémentaires -->
+<style>
+  .start-items {
+    background: rgba(56, 161, 105, 0.3);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px rgba(56, 161, 105, 0.3);
+    color: #d1f0d0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  }
+
+  .start-items:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(56, 161, 105, 0.6);
+    background: rgba(56, 161, 105, 0.5);
+  }
+
+  .start-items h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #a0e6a0;
+  }
+
+  .start-items p {
+    font-size: 18px;
+    margin: 0;
+    color: #e6f7e6;
+    font-weight: 600;
+  }
+</style>
+
+   <section class="quote-section" style="padding: 80px 0; background: linear-gradient(135deg, #2c3e50, #3498db); color: white;">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+    <div class="row" style="display: flex; flex-wrap: wrap; margin: 0 -15px; align-items: center;">
+      <!-- Partie Texte -->
+      <div class="col-lg-6" style="padding: 0 15px;">
+        <div class="quote-content" style="padding-right: 30px;">
+          <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 20px; line-height: 1.3;">
+            Vous avez un projet informatique?
+          </h2>
+          <p style="font-size: 18px; line-height: 1.6; margin-bottom: 30px; font-style: italic;">
+            Expliquez-nous votre projet en quelques mots et recevez gratuitement des conseils et un devis estimatif.
+          </p>
+          <a href="obtenir.html" class="quote-btn" 
+             style="display: inline-block; 
+                    padding: 12px 30px; 
+                    background-color: white; 
+                    color: #2c3e50; 
+                    text-decoration: none; 
+                    border-radius: 30px; 
+                    font-weight: 600; 
+                    transition: all 0.3s ease;
+                    border: 2px solid white;">
+            Demander un devis
+          </a>
+        </div>
+      </div>
+      
+      <!-- Partie Image avec effet bleu -->
+      <div class="col-lg-6" style="padding: 0 15px;">
+        <div class="quote-image" style="text-align: center; position: relative;">
+          <div style="position: relative; display: inline-block; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); border: 5px solid rgba(255,255,255,0.2);">
+            <img src="./images/informaticienne.jpeg" alt="Agent disponible pour votre projet" 
+                 style="max-width: 100%; height: auto; display: block; filter: brightness(0.9) sepia(0.3) hue-rotate(180deg) saturate(1.5);">
+            <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(52, 152, 219, 0.3); mix-blend-mode: multiply;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Styles supplémentaires -->
+<style>
+  .quote-section {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .quote-btn:hover {
+    background-color: transparent !important;
+    color: white !important;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  
+  @media (max-width: 992px) {
+    .quote-content {
+      padding-right: 0 !important;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .quote-btn {
+      margin: 0 auto;
+    }
+    
+    .col-lg-6 {
+      width: 100%;
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+    
+    .quote-image {
+      max-width: 80% !important;
+      margin: 0 auto !important;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .quote-section {
+      padding: 60px 0 !important;
+    }
+    
+    h2 {
+      font-size: 28px !important;
+    }
+    
+    p {
+      font-size: 16px !important;
+    }
+    
+    .quote-btn {
+      padding: 10px 25px !important;
+    }
+  }
+</style>
+
+<!-- Script pour les animations -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script>
+  new WOW().init();
+</script>
+
+
+    <!-- Footer Section -->
+<footer class="site-footer wow animate__fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
+    <div class="container">
+        <div class="row">
+            <!-- Logo Column -->
+            <div class="col-lg-12 col-xl-2 col-md-12 col-12">
+                <div class="footer-col text-center">
+                    <div class="footer-logo">
+                        <a href="/">
+                            <div class="logo-container">
+                                <img src="./images/Logo-It-Master-Africa-petit.png" width="168" height="157" class="img-fluid" alt="IT MASTER Logo" loading="lazy">
+                          </div>
+                        </a>
+                </div>
+                </div>
+            </div>
+            
+            <!-- Entreprise Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Entreprise</h4>
+                    <ul>
+                        <li><a href="/about">A propos de nous</a></li>
+                        <li><a href="/services">Nos services</a></li>
+                        <li><a href="/achievements">Nos réalisations</a></li>
+                        <li><a href="/partners">Nos partenaires</a></li>
+                        <li><a href="/team">Notre équipe</a></li>
+                        <li><a href="/references">Nos références</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Services Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="/services/software-development">Développement logiciel</a></li>
+                        <li><a href="/services/solution-integration">Intégration de solutions</a></li>
+                        <li><a href="/services/graphic-design">Création graphique</a></li>
+                        <li><a href="/services/cloud-services">Services cloud</a></li>
+                        <li><a href="/services/outsourcing">Infogérance</a></li>
+                        <li><a href="/services/consulting">Etude et conseil</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Support Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="/contact">Nous contacter</a></li>
+                        <li><a href="/id">Espace client</a></li>
+                        <li><a href="/get-quotation">Obtenir un devis</a></li>
+                        <li><a href="/apply">Nous rejoindre</a></li>
+                        <li><a href="/contact/brochure">Plaquette de présentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Newsletter Column -->
+            <div class="col-lg-12 col-xl-4 col-md-12 col-12">
+                <div class="footer-col" id="newsletter">
+                    <h4>Restons connectés!</h4>
+                    <p>Abonnez-vous à notre Newsletter pour ne manquer aucune de nos actualités et bénéficier des conseils gratuits en informatique.</p>
+                    <div class="footer-newsletter">
+                        <form action="" method="post">
+                            <div class="mb-3">
+										<input type="email" 
+											name="email" 
+											class="form-control"
+											placeholder="Votre adresse mail" 
+											required>
+											<input type="text" name="honeypot" style="display:none !important" tabindex="-1" autocomplete="off">
+									</div>
+										<div class="row">
+									<div class="col-12 mb-3">
+										<div class="g-recaptcha" data-sitekey="6Lcj7TsrAAAAAEXUs_gJCAMgUm7eO3rvv4C-2uu3" date-callback="enableSubmitBtn"></div>
+									</div>
+									</div>
+                            <button type="submit" name="en_submit" class="btn">S'abonner</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="align-items-center d-flex flex-column">
+                <!-- Copyright -->
+                <div class="mb-3">
+                    <div class="ftr-content">
+                        <p class="text-primary">
+                            Copyright © <a href="/">IT MASTER</a> 2025 | 
+                            Tous droits réservés | V.3.3
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Social Media -->
+                <div class="mb-3">
+    <div class="ftr-soci">
+        <div class="s-media_1">
+            <ul>
+                <li>
+                    <a href="https://www.facebook.com/itcorpga" target="_blank" style="color: #3b5998;">
+                        <i class="fab fa-facebook"></i>
+                        <span class="d-none d-sm-inline">Facebook</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/company/itcorpga" target="_blank" style="color: #0077b5;">
+                        <i class="fab fa-linkedin"></i>
+                        <span class="d-none d-sm-inline">LinkedIn</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/itcorpga" target="_blank" style="color: #1da1f2;">
+                        <i class="fab fa-twitter"></i>
+                        <span class="d-none d-sm-inline">Twitter</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com/itcorpga" target="_blank" style="color: #e1306c;">
+                        <i class="fab fa-instagram"></i>
+                        <span class="d-none d-sm-inline">Instagram</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@itcorpga" target="_blank" style="color: #ff0000;">
+                        <i class="fab fa-youtube"></i>
+                        <span class="d-none d-sm-inline">YouTube</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+                <!-- Legal Links -->
+                <div class="mb-3">
+                    <div class="ftr-content">
+                        <p>
+                            <a href="/legal/terms-and-conditions">Conditions générales d'utilisation</a>
+                            | <a href="/legal/privacy-policy">Politique de confidentialité</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to Top Button -->
+<div class="ScrollTop"><i class="fas fa-caret-up"></i></div>
+
+<!-- Required Scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<!-- Custom Scripts -->
+<script>
+    // Initialize WOW.js
+    new WOW().init();
+    
+    // Scroll to Top Functionality
+    window.addEventListener('scroll', function() {
+        var scrollTop = document.querySelector('.ScrollTop');
+        if (window.pageYOffset > 300) {
+            scrollTop.classList.add('visible');
+        } else {
+            scrollTop.classList.remove('visible');
+        }
+    });
+    
+    document.querySelector('.ScrollTop').addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+    // Cookie Consent Function
+    function v_cookie() {
+        fetch('/legal/m_v_cookie/', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            }
+        })
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('cookie_consent').style.display = "none";
+        })
+        .catch(error => console.error('Error:', error));
+    }
+    
+    // Language Switch Function
+    function switch_language(lang) {
+        fetch('/language/switch/' + lang + "/", {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            }
+        })
+        .then(response => {
+            location.reload();
+        })
+        .catch(error => console.error('Error:', error));
+    }
+    
+    // Auto-hide alerts after 10 seconds
+    window.setTimeout(function() {
+        $(".alert").hide();
+    }, 10000);
+</script>
+
+
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-up"></span></div>
+
+<script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/nav-tool.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/script.js"></script>
+<script src="js/color-settings.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    
+</body>
+</html>

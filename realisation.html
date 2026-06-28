@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>IT MASTER NOS REALISATION</title>
+
+
+<script>
+	function enableSubmitBtn(){
+		document.getElementById("mySubmitbtn").disabled=false;
+	}
+</script>
+
+<!-- image -->
+ <style>
+        /* Style de base pour l'image responsive */
+        .img-fluid {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Conteneur optionnel pour mieux contrôler la taille */
+        .logo-container {
+            width: 100%;
+            max-width: 168px; /* Largeur maximale = taille originale */
+            margin: 0 auto;
+        }
+        
+        /* Version mobile */
+        @media (max-width: 768px) {
+            .logo-container {
+                max-width: 120px;
+            }
+        }
+        
+        /* Version très petits écrans */
+        @media (max-width: 480px) {
+            .logo-container {
+                max-width: 100px;
+            }
+        }
+    </style>
+
+
+
+
+<!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <style>
+        /* Footer Styles */
+        .site-footer {
+            background-color: #2c3e50;
+            color: white;
+            padding-top: 60px;
+        }
+        
+        .footer-col {
+            margin-bottom: 30px;
+        }
+        
+        .footer-col h4 {
+            color: #fff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: #FFA500;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-col ul li a {
+            color: #ecf0f1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-col ul li a:hover {
+            color: #FFA500;
+        }
+        
+        .footer-logo img {
+            max-width: 150px;
+            height: auto;
+        }
+        
+        .footer-newsletter input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+        
+        .footer-newsletter button {
+            background-color: #FFA500;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+        
+        .footer-newsletter button:hover {
+            background-color: #e69500;
+        }
+        
+        .footer-bottom {
+            background-color: #1a252f;
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .ftr-content p, .ftr-content a {
+            color: #bdc3c7;
+            margin: 0 10px;
+        }
+        
+        .ftr-content a:hover {
+            color: #FFA500;
+            text-decoration: none;
+        }
+        /* Styles pour le conteneur principal */
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+/* Styles pour la liste des médias sociaux */
+.s-media_1 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem; /* Espacement entre les icônes */
+}
+
+.s-media_1 li {
+    display: inline-block;
+}
+
+/* Styles généraux des liens */
+.s-media_1 a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: opacity 0.3s ease;
+}
+
+.s-media_1 a:hover {
+    opacity: 0.8;
+}
+
+/* Couleurs spécifiques pour chaque réseau social */
+.s-media_1 a[href*="facebook.com"] {
+    color: #3b5998;
+}
+
+.s-media_1 a[href*="linkedin.com"] {
+    color: #0077b5;
+}
+
+.s-media_1 a[href*="twitter.com"] {
+    color: #1da1f2;
+}
+
+.s-media_1 a[href*="instagram.com"] {
+    color: #e1306c;
+}
+
+.s-media_1 a[href*="youtube.com"] {
+    color: #ff0000;
+}
+
+/* Style pour le texte à côté des icônes */
+.s-media_1 a .d-none.d-sm-inline {
+    display: none;
+}
+
+@media (min-width: 576px) {
+    .s-media .d-none.d-sm-inline {
+        display: inline;
+    }
+}
+
+/* Ajoutez ces classes à vos balises <a> */
+.social-facebook { color: #3b5998; }
+.social-linkedin { color: #0077b5; }
+.social-twitter { color: #1da1f2; }
+.social-instagram { color: #e1306c; }
+.social-youtube { color: #ff0000; }
+
+/* Exemple d'utilisation dans le HTML :
+<a href="..." class="social-facebook">...</a>
+*/
+        .ScrollTop {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #FFA500;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .ScrollTop.visible {
+            opacity: 1;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 991.98px) {
+            .footer-col {
+                text-align: center;
+            }
+            
+            .footer-col h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+	
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link href="css/responsive.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Nunito+Sans:wght@300;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Color Switcher Mockup -->
+<link href="css/color-switcher-design.css" rel="stylesheet">
+
+<!-- Color Themes -->
+<link id="theme-color-file" href="css/color-themes/default-theme.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="images/icone.png" type="image/x-icon">
+<link rel="icon" href="images/icone.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body class="hidden-bar-wrapper">
+
+<div class="page-wrapper">
+ 	
+    <!-- Preloader -->
+    <div class="preloader"></div>
+ 	
+ 	<!-- Main Header -->
+    <header class="main-header header-style-one">
+    <!-- Header Top -->
+    <div class="header-top">
+        <div class="auto-container">
+            <div class="clearfix">
+                <!-- Top Left -->
+                
+                <!-- Top Right -->
+                <div class="top-right pull-right">
+                    <!-- Social Box -->
+                    <ul class="social-box">
+                        <li>
+                                <a href="contacte.html">
+                                    <img src="./images/backup.png" alt="Espace client">
+                                    <span>Espace client</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="rejoindre.html">
+                                    <img src="./images/telephone.png" alt="Nous rejoindre">
+                                    <span>Nous rejoindre</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="account.html">
+                                    <img src="./images/hotline.png" alt="Nous contacter">
+                                    <span>Nous Contacter</span>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!--Header-Upper-->
+    <div class="header-upper">
+        <div class="auto-container clearfix">
+            <div class="pull-left logo-box">
+                <div class="logo"><a href="index.html"><img src="./images/Logo-It-Master-Africa-petit.png" alt="" title="" width="180"></a></div>
+            </div>
+            
+            <div class="nav-outer clearfix">
+                <!-- Mobile Navigation Toggler -->
+                <div class="mobile-nav-toggler"><span class="icon flaticon-menu"></span></div>
+                
+                <!-- Main Menu -->
+                <nav class="main-menu navbar-expand-md">
+                    <div class="navbar-header">
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
+                    
+                    <div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+                        <ul class="navigation clearfix">
+                            <li ><a href="index.html" >Acceuil</a>
+                            </li>
+    
+                                
+                            </li>
+                            <li class="dropdown"><a href="#">Nos services</a>
+                                <ul>
+                                    <li><a href="development.html">Développement</a></li>
+                                    <li><a href="intégration.html">Fortmation</a></li>
+                                    <li><a href="creation_graphique.html">Conseil</a></li>
+                                    
+                                </ul>
+                            </li>
+                            <li><a href="realisation.html">Nos réalisations</a></li>
+							<li><a href="about.html">A propos</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                
+                <!-- Right Side Container -->
+                <div class="outer-box clearfix">
+                  
+                    
+                    <!-- Quote Button -->
+                    <div class="btn-box">
+                        <a href="contact.html" class="theme-btn btn-style-one"><span class="txt">Free Consulting</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Header Upper-->
+    
+    <!-- Sticky Header -->
+    <div class="sticky-header">
+        <div class="auto-container clearfix">
+            <div class="logo pull-left">
+                <a href="index.html" title=""><img src="images/Logo-It-Master-Africa.png"  width="180" title=""></a>
+            </div>
+            
+            <div class="pull-right">
+                <nav class="main-menu">
+                   
+                </nav>
+                
+            </div>
+        </div>
+    </div>
+    <!-- End Sticky Menu -->
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn"><span class="icon flaticon-multiply"></span></div>
+        
+        <nav class="menu-box">
+            <div class="nav-logo"><a href="index.html"><img src="images/Logo-It-Master-Africa-petit.png" width="180" alt="" title=""></a></div>
+            <div class="menu-outer"><!-- Menu will be cloned here by JavaScript --></div>
+        </nav>
+    </div>
+    <!-- End Mobile Menu -->
+</header>
+
+
+
+
+<style>
+    /* Styles modernisés pour la section de valeur */
+    .votr-v-sec {
+        padding: 100px 0;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9f0f5 100%);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .votr-v-sec::before {
+        content: '';
+        position: absolute;
+        top: -50px;
+        left: -50px;
+        width: 200px;
+        height: 200px;
+        background: rgba(30, 144, 255, 0.1);
+        border-radius: 50%;
+        filter: blur(30px);
+    }
+    
+    .votr-v-sec::after {
+        content: '';
+        position: absolute;
+        bottom: -80px;
+        right: -80px;
+        width: 300px;
+        height: 300px;
+        background: rgba(255, 165, 0, 0.1);
+        border-radius: 50%;
+        filter: blur(40px);
+    }
+    
+    .votr-v-outr h2 {
+        color: #2c3e50;
+        font-size: 2.8rem;
+        margin-bottom: 25px;
+        font-weight: 800;
+        position: relative;
+        display: inline-block;
+    }
+    
+    .votr-v-outr h2::after {
+        content: '';
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(90deg, #FFA500, #1E90FF);
+        border-radius: 2px;
+    }
+    
+    .votr-v-outr p {
+        color: #555;
+        font-size: 1.2rem;
+        line-height: 1.9;
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+    }
+    
+    /* Styles premium pour la bannière */
+    .notre_outr {
+        margin: 80px 0;
+        position: relative;
+    }
+    
+    .notre_outr .container {
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        position: relative;
+        z-index: 1;
+    }
+    
+    .notre_outr .container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(45deg, rgba(30,144,255,0.2) 0%, rgba(255,165,0,0.2) 100%);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        z-index: 1;
+    }
+    
+    .notre_outr .container:hover {
+        transform: translateY(-10px) scale(1.01);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+    }
+    
+    .notre_outr .container:hover::before {
+        opacity: 1;
+    }
+    
+    .notre_outr img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.8s cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+    
+    .notre_outr .container:hover img {
+        transform: scale(1.05);
+    }
+    
+    /* Effet de flottement pour la section */
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0px); }
+    }
+    
+    .votr-v-outr {
+        animation: float 6s ease-in-out infinite;
+    }
+    
+    /* Responsive design */
+    @media (max-width: 768px) {
+        .votr-v-sec {
+            padding: 60px 0;
+        }
+        
+        .votr-v-outr h2 {
+            font-size: 2rem;
+        }
+        
+        .votr-v-outr p {
+            font-size: 1rem;
+        }
+        
+        .notre_outr {
+            margin: 50px 0;
+        }
+    }
+</style>
+
+<section class="votr-v-sec">
+    <div class="container">
+        <div class="votr-v-outr text-center">
+            <h2>Nos réalisations</h2>
+            <p>
+                Découvrez nos projets récents et notre expertise en action
+            </p>
+        </div>
+    </div>
+</section>
+
+<div class="notre_outr">
+    <div class="container">
+        <img src="./images/realisation.png" alt="Développement logiciel" class="img-fluid"/>
+    </div>
+</div>
+	
+    <!--End Page Title-->
+	
+    <section class="nos-product-sec">
+    <div class="container">
+        <div class="section-title">
+            <h2>Découvrez nos réalisations</h2>
+            <p>
+                Nous garantissons, pour chacun de nos travaux, un résultat de qualité supérieure répondant aux exigences de nos clients respectifs. Consultez ci-dessous certaines de nos réalisations dans divers domaines d'activité.
+            </p>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Item 1 -->
+            <div class="portfolio-item">
+                <figure class="portfolio-thumb">
+                    <img src="./images/rea_1.png" 
+                         alt="Portail institutionnel UNG"
+                         loading="lazy"
+                         class="portfolio-image">
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">Université Numérique du Gabon (UNG)</h3>
+                            <h4>Portail institutionnel</h4>
+                            <p class="cat">Portail institutionnel (Français et Anglais)</p>
+                            <a href="https://www.ung.ga" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="portfolio-item">
+                <figure class="portfolio-thumb">
+                    <img src="./images/rea_2.png" 
+                         alt="Plateforme BGFIBank"
+                         loading="lazy"
+                         class="portfolio-image">
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">BGFIBank Gabon</h3>
+                            <h4>LeClient.BGFI</h4>
+                            <p class="cat">Plateforme web d'ouverture de compte bancaire</p>
+                            <a href="https://leclient.bgfi.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="portfolio-item">
+                <figure class="portfolio-thumb">
+                    <img src="./images/rea_3.png" 
+                         alt="Site web CECA"
+                         loading="lazy"
+                         class="portfolio-image">
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">CECA</h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat">Site web de présentation d'entreprise</p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="portfolio-item">
+                <figure class="portfolio-thumb">
+                    <img src="./images/rea_4.png" 
+                         alt="Site web FEG"
+                         loading="lazy"
+                         class="portfolio-image">
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">Fédération des Entreprises du Gabon (FEG)</h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat">Site web de présentation de la FEG</p>
+                            <a href="https://www.feg.ga" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="portfolio-item">
+                <figure class="portfolio-thumb">
+                    <img src="./images/rea_5.png" 
+                         alt="Plateforme ImmoDem"
+                         loading="lazy"
+                         class="portfolio-image">
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">ImmoDem</h3>
+                            <h4>Plateforme web</h4>
+                            <p class="cat">Plateforme web immobilière</p>
+                            <a href="https://www.immodem.ga" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+
+            <!-- Item 6 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_6.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">GStore Music  </h3>
+                            <h4>Plateforme web  e</h4>
+                            <p class="cat"> Plateforme web de vente et de promotion de la musique Gabonaise </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 7 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_7.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> YORHA CONSULTING </h3>
+                            <h4> Application mobile </h4>
+                            <p class="cat"> Application mobile de mise en relation avec les dépanneurs  (Android)</p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 8 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_8.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">   WOUBAR </h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat"> Site web de présentation d'entreprise (Français et Anglais) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 9 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_9.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">  Ministère de l'éducation nationale   </h3>
+                            <h4> SYGOR  </h4>
+                            <p class="cat">Système Gabonais de Gestion de l'Orientation (SYGOR)</p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 10 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_10.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> ImmoDem</h3>
+                            <h4>  Application mobile </h4>
+                            <p class="cat"> Application mobile immobilière (Android et iOS) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 10-->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_11.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> COP Project Management    </h3>
+                            <h4> Site web vitrine  </h4>
+                            <p class="cat"> Site web de présentation d'entreprise  (Français et Anglais) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 11 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_12.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">TRACKALLSECURE</h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat"> Site web de présentation d'entreprise (Français et Anglais)  </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 12 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_13.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> COMAFI GABO</h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat">Site web de présentation d'entreprise</p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 13 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_14.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">   Ministère des Mines et de la Géologie   </h3>
+                            <h4>PROMINES</h4>
+                            <p class="cat">Plateforme nationale dédiée au opérateurs des mines et carrières du Gabon  </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 14 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_15.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">RDV TOUR</h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat">Site web de présentation d'entreprise</p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 15 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_16.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">MANIBUS TV    </h3>
+                            <h4>Site web vitrine</h4>
+                            <p class="cat"> Plateforme WebTV (Français, Anglais, Espagnol)  </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 16 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_17.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">SPEEDY GABONA</h3>
+                            <h4>Application mobile </h4>
+                            <p class="cat"> Application mobile pour le transport en taxi (Android)  </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 3 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_18.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> Emmanuel TAIDJARE </h3>
+                            <h4>Site web personnel </h4>
+                            <p class="cat"> Site web personnel (Français et Anglais) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 17 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_19.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading">  CARRÉ D'AS  </h3>
+                            <h4> Site web vitrine </h4>
+                            <p class="cat"> Site web de présentation d'entreprise (Français et Anglais) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+				 <!-- Item 18 -->
+                <div class="portfolio-item">
+                    <figure class="portfolio-thumb">
+                        <img src="./images/rea_20.png" 
+                             alt="Site web CECA"
+                             loading="lazy">
+                    </figure>
+                    <div class="overlay-wrapper">
+                        <div class="portfolio-info">
+                            <h3 class="heading"> Université Numérique du Gabon (UNG)    </h3>
+                            <h4>UNG Mobile   </h4>
+                            <p class="cat">Application mobile UNG (Android et iOS) </p>
+                            <a href="https://www.c-e-c-a.com" target="_blank" class="discover-btn yellow_btn">
+                                Découvrir <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+        </div>
+
+        <p class="more-text">... et bien d'autres</p>
+
+        <div class="video-btn-container">
+            <a href="https://www.youtube.com/@itcorpga" target="_blank" class="get-quote-btn blue-drk">
+                <i class="fas fa-play"></i> Nos réalisations en vidéo
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Styles optimisés pour voir les images en entier */
+    .nos-product-sec {
+        padding: 60px 0;
+        background: #f9f9f9;
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    
+    .portfolio-item {
+        position: relative;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+        aspect-ratio: 4/3; /* Conserver le ratio d'aspect */
+    }
+    
+    .portfolio-image {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* Affiche l'image en entier sans rognage */
+        background: #f0f0f0;
+        display: block;
+    }
+    
+    .overlay-wrapper {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.8);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+    
+    .portfolio-item:hover .overlay-wrapper {
+        opacity: 1;
+    }
+    
+    .portfolio-info {
+        color: white;
+        text-align: center;
+        width: 100%;
+    }
+
+    
+/* Centrage du bouton vidéo */
+.video-btn-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+    
+    
+    /* Styles des boutons */
+.discover-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    background: #ffcc00;
+    color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    min-width: 120px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.discover-btn:hover {
+    background: #ffd633;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.discover-btn i {
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+}
+
+.discover-btn:hover i {
+    transform: translateX(3px);
+}
+
+/* Bouton vidéo */
+.get-quote-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    background: #0066cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.get-quote-btn:hover {
+    background: #0052a3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.get-quote-btn i {
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.get-quote-btn:hover i {
+    transform: scale(1.1);
+}
+
+/* Variante de bouton */
+.yellow_btn {
+    background: #ffcc00;
+    color: #333;
+}
+
+.blue_btn {
+    background: #0066cc;
+    color: white;
+}
+
+.blue_btn:hover {
+    background: #0052a3;
+    color: white;
+}
+
+/* Bouton avec icône */
+.btn-with-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .discover-btn,
+    .get-quote-btn {
+        padding: 8px 15px;
+        font-size: 0.8rem;
+    }
+}
+</style>
+
+<script>
+    // Script d'animation
+    document.addEventListener('DOMContentLoaded', function() {
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        portfolioItems.forEach((item, index) => {
+            item.style.animation = `fadeInUp 0.5s forwards ${index * 0.1}s`;
+            item.style.opacity = '0';
+        });
+    });
+</script>
+
+<section class="life-in-coutries-sec realisation-sec" style="background: linear-gradient(135deg, #1e4620, #68d391); padding: 80px 0; color: white;">
+  <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 15px;">
+    <div class="section-title wht text-center with-arrow wow animate__fadeInUp" 
+         data-wow-duration="2s" data-wow-delay="0.3s" data-aos="fade-up"
+         style="margin-bottom: 50px;">
+      <h2 style="font-size: 36px; margin-bottom: 20px; font-weight: 700;">
+        Quelques chiffres clés
+      </h2>
+      <p style="color: rgba(255,255,255,0.85); font-size: 16px; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+        Au fil des années, notre parcours s'est enrichi de réalisations remarquables dans divers domaines, tout en fournissant un accompagnement sur mesure à nos clients en fonction de leurs besoins spécifiques.
+      </p>
+    </div>
+
+    <div class="life-in-outr">
+      <div class="row" style="display: flex; flex-wrap: wrap; margin: 0 -15px;">
+        <!-- Collaborateurs -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="15">0</span><span>+</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Collaborateurs
+            </p>
+          </div>
+        </div>
+
+        <!-- Clients satisfaits -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="95">0</span><span>%</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Clients satisfaits
+            </p>
+          </div>
+        </div>
+
+        <!-- Années d'expérience -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="7">0</span><span>+</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Années d'expérience
+            </p>
+          </div>
+        </div>
+
+        <!-- Projets aboutis -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12" style="padding: 0 15px; margin-bottom: 30px;">
+          <div class="start-items" style="background: rgba(255, 255, 255, 0.12); border-radius: 12px; padding: 30px; text-align: center; height: 100%; backdrop-filter: blur(8px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <h2 style="font-size: 48px; margin-bottom: 10px; font-weight: 700; color: #c6f6d5;">
+              <span class="counter" data-target="97">0</span><span>%</span>
+            </h2>
+            <p style="font-size: 18px; margin: 0; color: rgba(255,255,255,0.9); font-weight: 600;">
+              Projets aboutis
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Script compteur (inchangé) -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const counters = document.querySelectorAll('.counter');
+  const speed = 200;
+  
+  const animateCounters = () => {
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      const increment = target / speed;
+      
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(animateCounters, 1);
+      } else {
+        counter.innerText = target;
+      }
+    });
+  };
+  
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounters();
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  
+  observer.observe(document.querySelector('.life-in-coutries-sec'));
+});
+</script>
+
+<!-- Styles CSS supplémentaires -->
+<style>
+  .start-items {
+    background: rgba(56, 161, 105, 0.3);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px rgba(56, 161, 105, 0.3);
+    color: #d1f0d0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  }
+
+  .start-items:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(56, 161, 105, 0.6);
+    background: rgba(56, 161, 105, 0.5);
+  }
+
+  .start-items h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #a0e6a0;
+  }
+
+  .start-items p {
+    font-size: 18px;
+    margin: 0;
+    color: #e6f7e6;
+    font-weight: 600;
+  }
+</style>
+
+
+	<!-- Footer Section -->
+<footer class="main-footer style-two">
+    <div class="pattern-layer-one" style="background-image: url(images/background/pattern-7.png)"></div>
+    <div class="pattern-layer-two" style="background-image: url(images/background/pattern-8.png)"></div>
+    <div class="container">
+        <div class="row">
+            <!-- Logo Column -->
+            <div class="col-lg-12 col-xl-2 col-md-12 col-12">
+                <div class="footer-col text-center">
+                    <div class="footer-logo">
+                        <a href="/">
+                            <div class="logo-container">
+                                 <img src="./images/Logo-It-Master-Africa-petit.png" width="168" height="157" class="img-fluid" alt="IT MASTER Logo" loading="lazy">
+                           </div>
+                        </a>
+                </div>
+                </div>
+            </div>
+            
+            <!-- Entreprise Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Entreprise</h4>
+                    <ul>
+                        <li><a href="/about">A propos de nous</a></li>
+                        <li><a href="/services">Nos services</a></li>
+                        <li><a href="/achievements">Nos réalisations</a></li>
+                        <li><a href="/partners">Nos partenaires</a></li>
+                        <li><a href="/team">Notre équipe</a></li>
+                        <li><a href="/references">Nos références</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Services Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="/services/software-development">Développement logiciel</a></li>
+                        <li><a href="/services/solution-integration">Intégration de solutions</a></li>
+                        <li><a href="/services/graphic-design">Création graphique</a></li>
+                        <li><a href="/services/cloud-services">Services cloud</a></li>
+                        <li><a href="/services/outsourcing">Infogérance</a></li>
+                        <li><a href="/services/consulting">Etude et conseil</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Support Column -->
+            <div class="col-lg-6 col-xl-2 col-md-6 col-12">
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="/contact">Nous contacter</a></li>
+                        <li><a href="/id">Espace client</a></li>
+                        <li><a href="/get-quotation">Obtenir un devis</a></li>
+                        <li><a href="/apply">Nous rejoindre</a></li>
+                        <li><a href="/contact/brochure">Plaquette de présentation</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Newsletter Column -->
+            <div class="col-lg-12 col-xl-4 col-md-12 col-12">
+                <div class="footer-col" id="newsletter">
+                    <h4>Restons connectés!</h4>
+                    <p class="text-white">Abonnez-vous à notre Newsletter pour ne manquer aucune de nos actualités et bénéficier des conseils gratuits en informatique.</p>
+                    <div class="footer-newsletter">
+                        <form action="" method="post">
+                            <div class="mb-3">
+										<input type="email" 
+											name="email" 
+											class="form-control"
+											placeholder="Votre adresse mail" 
+											required>
+											<input type="text" name="honeypot" style="display:none !important" tabindex="-1" autocomplete="off">
+									</div>
+										<div class="row">
+									<div class="col-12 mb-3">
+										<div class="g-recaptcha" data-sitekey="6Lcj7TsrAAAAAEXUs_gJCAMgUm7eO3rvv4C-2uu3" date-callback="enableSubmitBtn"></div>
+									</div>
+									</div>
+                            <button type="submit" name="en_submit" class="btn">S'abonner</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="align-items-center d-flex flex-column">
+                <!-- Copyright -->
+                <div class="mb-3">
+                    <div class="ftr-content">
+                        <p class="text-primary">
+                            Copyright © <a href="/">IT MASTER</a> 2025 | 
+                            Tous droits réservés | V.3.3
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Social Media -->
+                <div class="mb-3">
+    <div class="ftr-soci">
+        <div class="s-media_1">
+            <ul>
+                <li>
+                    <a href="https://www.facebook.com/itcorpga" target="_blank" style="color: #3b5998;">
+                        <i class="fab fa-facebook"></i>
+                        <span class="d-none d-sm-inline">Facebook</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/company/itcorpga" target="_blank" style="color: #0077b5;">
+                        <i class="fab fa-linkedin"></i>
+                        <span class="d-none d-sm-inline">LinkedIn</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/itcorpga" target="_blank" style="color: #1da1f2;">
+                        <i class="fab fa-twitter"></i>
+                        <span class="d-none d-sm-inline">Twitter</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com/itcorpga" target="_blank" style="color: #e1306c;">
+                        <i class="fab fa-instagram"></i>
+                        <span class="d-none d-sm-inline">Instagram</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/@itcorpga" target="_blank" style="color: #ff0000;">
+                        <i class="fab fa-youtube"></i>
+                        <span class="d-none d-sm-inline">YouTube</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+                <!-- Legal Links -->
+                <div class="mb-3">
+                    <div class="ftr-content">
+                        <p>
+                            <a href="/legal/terms-and-conditions">Conditions générales d'utilisation</a>
+                            | <a href="/legal/privacy-policy">Politique de confidentialité</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to Top Button -->
+<div class="ScrollTop"><i class="fas fa-caret-up"></i></div>
+
+<!-- Required Scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<!-- Custom Scripts -->
+<script>
+    // Initialize WOW.js
+    new WOW().init();
+    
+    // Scroll to Top Functionality
+    window.addEventListener('scroll', function() {
+        var scrollTop = document.querySelector('.ScrollTop');
+        if (window.pageYOffset > 300) {
+            scrollTop.classList.add('visible');
+        } else {
+            scrollTop.classList.remove('visible');
+        }
+    });
+    
+    document.querySelector('.ScrollTop').addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+    // Cookie Consent Function
+    function v_cookie() {
+        fetch('/legal/m_v_cookie/', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            }
+        })
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('cookie_consent').style.display = "none";
+        })
+        .catch(error => console.error('Error:', error));
+    }
+    
+    // Language Switch Function
+    function switch_language(lang) {
+        fetch('/language/switch/' + lang + "/", {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+            }
+        })
+        .then(response => {
+            location.reload();
+        })
+        .catch(error => console.error('Error:', error));
+    }
+    
+    // Auto-hide alerts after 10 seconds
+    window.setTimeout(function() {
+        $(".alert").hide();
+    }, 10000);
+</script>
+
+
+<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-arrow-up"></span></div>
+
+<script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/tilt.jquery.min.js"></script>
+<script src="js/jquery.paroller.min.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/nav-tool.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/script.js"></script>
+<script src="js/color-settings.js"></script>
+
+    
+</body>
+</html>
